@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Form: Để tạo biểu mẫu thao tác với các dữ liệu -->
+     <form action="" method="get">
+
+
+
+        <div>
+            <label for="userName">Tên người dùng</label>
+            <input
+                type="text"
+                placeholder="Nhập tên người dùng"
+                maxlength="18"
+                minlength="2"
+                value="Cristiano Ronaldo"
+                readonly
+                id="userName"
+            />
+        </div>
+        <br/>
+
+        <div><label for="number">Tuổi:<input type="number" id="number"/></label></div>
+        <br/>
+
+        <div><label>Email:<input type="email" id="email"/></label></div>
+        <br/>
+
+        <div><label>Chọn màu yêu thích:<input type="color" id="color"/></label></div>
+        <br/>
+
+        <div><label>Ngày tháng năm sinh:<input type="date" id="date"/></label></div>
+        <br/>
+
+        <div><label>Mật khẩu:<input type="password" id="password"/></label></div>
+        <br/>
+
+        <div>Mật khẩu:<input type="range"/></div>
+        <br/>
+
+        <div>
+            <textarea
+                name=""
+                id=""
+                rows="3"
+                placeholder="Nhập miêu tả"
+                ></textarea>
+        </div>
+        <br/>
+
+        <div>
+            <label for="nam">Nam</label>
+            <input type="radio" id="nam" name="gioitinh" value="nam"/>
+            <label for="nu">Nữ</label>
+            <input type="radio" id="nu" name="gioitinh" value="nu"/>
+        </div>
+
+        <div>
+            <label for="Toan">Toán</label>
+            <input type="checkbox" id="Toan" name="Mon hoc" value="Toan"/>
+            <label for="Van">Văn</label>
+            <input type="checkbox" id="Van" name="Mon hoc" value="Van"/>
+            <label for="Anh">Anh</label>
+            <input type="checkbox" id="Anh" name="Mon hoc" value="Anh"/>
+        </div>
+        <div>
+            
+            <select name="city" id="city">
+                <option value="">Hà Nội</option>
+                <option value="">Thái Bình</option>
+                <option value="">Hồ Chí Minh</option>
+            </select>
+        </div>
+
+        <button type="submit">Submit</button>
+
+     </form>
+    
+</body>
+</html>
